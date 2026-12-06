@@ -1,14 +1,20 @@
 # Download
 Download link for Samsung Music, please do not mirror or reupload the file
 
-- [Samsung Music Build 1.9.0 (latest)](https://devuploads.com/k4zi5gmlkj2t)
+- [Samsung Music Build 1.9.1 (latest)](https://devuploads.com/r68evkb3px4f)
 - Spotify and Melon no longer separated, you can switch from Customizations
 
 ### Please read [FAQ](https://github.com/AyraHikari/SamsungMusicPort?tab=readme-ov-file#faq) before asking some questions
 
-### Also consider my own creation that highly referenced from Samsung Music: https://github.com/AyraHikari/AyraMusic
+#### Also consider my own creation that highly referenced from Samsung Music: https://github.com/AyraHikari/AyraMusic
 
 # Changelog
+
+## [Version 1.9.1](https://devuploads.com/r68evkb3px4f)
+- Fixed widget cannot be added
+- Fixed set as ringtone and alarm
+- Fixed changing cover or album art causing app crashes
+- All previous patches remain
 
 ## [Version 1.9.0](https://devuploads.com/k4zi5gmlkj2t)
 - New port, based on version 16.2.46.0 (One UI 8.5)
