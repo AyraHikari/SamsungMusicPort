@@ -1,7 +1,7 @@
 # Download
 Download link for Samsung Music, please do not mirror or reupload the file
 
-- [Samsung Music Build 1.9.1 (latest)](https://devuploads.com/r68evkb3px4f)
+- [Samsung Music Build 1.9.2 (latest)](https://devuploads.com/hz7tjgy0etfy)
 - Spotify and Melon no longer separated, you can switch from Customizations
 
 ### Please read [FAQ](https://github.com/AyraHikari/SamsungMusicPort?tab=readme-ov-file#faq) before asking some questions
@@ -9,6 +9,9 @@ Download link for Samsung Music, please do not mirror or reupload the file
 #### Also consider my own creation that highly referenced from Samsung Music: https://github.com/AyraHikari/AyraMusic
 
 # Changelog
+
+## [Version 1.9.2](https://devuploads.com/hz7tjgy0etfy)
+- Fixed lockscreen control for Android 15 or lower. Please note it was deprecated for Android 16 above from samsung code
 
 ## [Version 1.9.1](https://devuploads.com/r68evkb3px4f)
 - Fixed widget cannot be added
